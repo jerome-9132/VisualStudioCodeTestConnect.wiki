@@ -20,7 +20,7 @@ Un tutoriel est disponible à cette adresse : https://git-scm.com/book/en/v2/Git
 Vous avez défini la localisation de la racine du repository au point 2.
 Sur windows utiliser Powershell plutôt que le prompt.
 
-## 5) Installer electron via npm (node.js) :
+## 5. Installer electron via npm (node.js) :
 Dans la console/terminal (ouverte au point 4) taper au choix :
 * (Pour installer en tant que dependance du projet) npm install electron --save-dev
 	OU
