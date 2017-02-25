@@ -1,4 +1,4 @@
-# Comment esssayer le projet ?
+# Comment essayer le projet ?
 
 ## Prérequis :
 Il vous faut connaître les commandes de bases des shells Linux ou du powershell Windows
