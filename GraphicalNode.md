@@ -1,4 +1,15 @@
+## Introduction
+
+Un document pseudocode est réprésentable soit la forme d'un arbre n-aire.  
+
+Chaque noeud de cet arbre possède un parent (sauf la racine).
+Il existe deux principales catégories de noeuds: 
+* les noeuds qui peuvent posséder des enfants : InclusiveNode. Toutes les branches de l'arbre ci-dessus ( While(i<10), If(i<5) ) sont de cette catégorie;
+* les noeuds qui ne peuvent posséder d'enfant : FlatNode. Les feuilles de l'arbre ci-dessus ( Ecrire(i), i<-i+1, Ecrire("plus petit que 5") ) sont de cette catégorie.
+
+
 ## Classe (Abstraite) GraphicalNode
+
 Classes Héritées:  
    &ensp;&ensp;&ensp;**Editor.AllNodes.GraphicalNode**
 
