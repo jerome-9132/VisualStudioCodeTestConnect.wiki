@@ -1,1 +1,0 @@
-This is a link to the home page [Home page](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki)
