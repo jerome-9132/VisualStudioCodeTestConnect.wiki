@@ -31,10 +31,6 @@ Interface implémentées:
 | (_GraphicalNode_) parentInstance | Référence vers le noeud parent de ce noeud dans l'arbre du document pseudocode. |
 | (_String_) elementClassName      | _(À réfléchir)_ Nom du type de noeud - Déterminé par la classe qui implémentera GraphicalNode. |
 
-* parentInstance &ensp; (_GraphicalNode_)  
-    &ensp;Référence vers le noeud parent de ce noeud dans l'arbre du document pseudocode. 
-* elementClassName &ensp; (_String_)  
-    &ensp;_(À réfléchir)_ Nom du type de noeud - Déterminé par la classe qui implémentera GraphicalNode.
 
 ##### &ensp;&ensp; Attributs hérités:
 
