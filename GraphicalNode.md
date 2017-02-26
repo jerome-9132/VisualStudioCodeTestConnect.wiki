@@ -38,7 +38,7 @@ Interface implémentées:
 ### Constructeur: 
 &ensp;&ensp; **constructor** (&ensp; elementClassName (String) &ensp;)  
 &ensp;&ensp; Ce constructeur est exclusivement utilisé par les classes héritant de GraphicalNode.  
-&ensp;&ensp; Il n'est pas souhaitable d'instancier la classe GraphicalNode directement (Elle n'est pas utilisable en tant que telle). 
+&ensp;&ensp; Il n'est pas souhaitable d'instancier la classe GraphicalNode directement, car elle n'est pas utilisable en tant que telle. 
 
 
 ***
