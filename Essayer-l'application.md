@@ -1,3 +1,16 @@
+# Editeur de pseudocode
+
+## Description
+Ce projet a pour objectif de créer un logiciel d'édition de pseudocode.  
+Le pseudocode est un langage non normalisé qui permet de décrire des algorithmes indépendamment de tout langage de programmation.
+
+
+Exemple de pseudocode : 
+![Un premier exemple de pseudocode]( VisualStudioCodeTestConnect/Documentation/Pictures/ExampleOfPseudoCode01.png )
+![Un deuxième exemple de pseudocode]( VisualStudioCodeTestConnect/Documentation/Pictures/ExampleOfPseudoCode02.png )
+
+Les technologies utilisées dans le cadre de ce projet sont le JavaScript (Ecma 6), l'HTML/CSS et Github's Electron.
+
 ## Comment essayer le projet ?
 
 ### Prérequis :
