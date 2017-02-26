@@ -1,2 +1,0 @@
-This is a link to the [Home page](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki)
-And this is a link to the [Second page](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/Second-page-test)
