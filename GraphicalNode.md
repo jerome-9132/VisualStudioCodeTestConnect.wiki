@@ -22,7 +22,8 @@ Classes Héritées:
 
 Interface implémentées:
 
-***
+
+
 
 ### Attributs: 
 ##### &ensp;&ensp; Attributs directs:
@@ -41,6 +42,10 @@ Interface implémentées:
 &ensp;&ensp; Il n'est pas souhaitable d'instancier la classe GraphicalNode directement, car elle n'est pas utilisable en tant que telle. 
 
 
-***
-
-***
+### Méthodes:
+##### &ensp;&ensp; Méthodes directs:
+|                 méthode                 |          description                                    |
+| --------------------------------------- | ------------------------------------------------------- |
+| public _GraphicalNode_ getParentNode()  | Retourne le noeud parent du noeud. Si le noeud n'a pas de parent null sera retourné. |
+| public setParentNode( _GtaphicalNode_ parentNode ) | Définit le nouveau parent du noeud.
+| (_String_) elementClassName      | _(À réfléchir)_ Nom du type de noeud - Déterminé par la classe qui implémentera GraphicalNode. |
