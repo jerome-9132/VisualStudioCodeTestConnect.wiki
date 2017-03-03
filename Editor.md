@@ -1,6 +1,7 @@
 ## Introduction
 
-Un document pseudocode est réprésentable soit la forme d'un arbre n-aire.  
+Un document pseudocode est réprésentable sous la forme d'un arbre n-aire.  
+
 &ensp;&ensp;
 ![An example of pseudocode.](https://github.com/jerome-9132/VisualStudioCodeTestConnect/blob/master/Documentation/Pictures/ExampleOfPseudoCodeTree01.png?raw=true)&ensp;&ensp;&ensp;
 ![The previous example of Pseudocode displayed as a tree.](https://github.com/jerome-9132/VisualStudioCodeTestConnect/blob/master/Documentation/Pictures/ExampleOfPseudoCodeTree02.png?raw=true)
