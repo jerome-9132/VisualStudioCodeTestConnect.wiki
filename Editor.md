@@ -7,7 +7,7 @@ Un document pseudocode est réprésentable sous la forme d'un arbre n-aire.
 ![The previous example of Pseudocode displayed as a tree.](https://github.com/jerome-9132/VisualStudioCodeTestConnect/blob/master/Documentation/Pictures/ExampleOfPseudoCodeTree02.png?raw=true)
 
 Chaque noeud de cet arbre possède un parent (sauf la racine).
-Il existe deux principales catégories de noeuds: 
+Il existe deux principales catégories de noeuds ([GraphicalNode](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/GraphicalNode)): 
 * les noeuds qui peuvent posséder des enfants : InclusiveNode.  
   Toutes les branches de l'arbre ci-dessus ( While(i<10), If(i<5) ) appartiennent à cette catégorie;
 * les noeuds qui ne peuvent pas posséder d'enfants : FlatNode.  
