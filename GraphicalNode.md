@@ -1,4 +1,4 @@
-## Classe (Abstraite) GraphicalNode
+## Classe Abstraite GraphicalNode
 
 Classes Héritées:  
    &ensp;&ensp;&ensp;**Editor.AllNodes.GraphicalNode**
@@ -33,3 +33,6 @@ Interface implémentées:
 | public setParentNode( _GtaphicalNode_ parentNode ) | Définit le parent du noeud, remplace l'ancienne valeur si il y en avait déjà une. |
 | public _String_ getElementClassName()   | _(À réfléchir)_ Retourne le nom du type de noeud (se référer à l'attribut elementClassName). |
 | public _Type_ getSurroundingDiv()       | Retourne la référence jQuery vers la Div principale qui compose le noeud. Dans le document DOM  |
+
+##### &ensp;&ensp; Méthodes héritées:  
+
