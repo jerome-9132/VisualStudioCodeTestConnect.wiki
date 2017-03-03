@@ -48,4 +48,5 @@ Interface implémentées:
 | --------------------------------------- | ------------------------------------------------------- |
 | public _GraphicalNode_ getParentNode()  | Retourne le noeud parent du noeud. Si le noeud n'a pas de parent, la valeur "null" sera retournée. |
 | public setParentNode( _GtaphicalNode_ parentNode ) | Définit le nouveau parent du noeud.
-| (_String_) elementClassName      | _(À réfléchir)_ Nom du type de noeud - Déterminé par la classe qui implémentera GraphicalNode. |
+| public _String_ getElementClassName()   | _(À réfléchir)_ Retourne le nom du type de noeud (se référer à l'attribut elementClassName). |
+| public _Type_ getSurroundingDiv()       | Retourne la référence jQuery vers la Div principale qui compose le noeud. |
