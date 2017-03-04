@@ -1,20 +1,20 @@
-* 2.1 GraphicalNode
-   * 2.1.1 FlatNode
-      * 2.1.1.1 SpVariableDeclaration
-      * 2.1.1.2 Assignment
-      * 2.1.1.3 ArrayDeclaration
-      * 2.1.1.4 Read
-      * 2.1.1.5 Write
-      * 2.1.1.6 RcVariableDeclaration
-      * 2.1.1.7 FunctionCall
-      * 2.1.1.8 ProcedureCall
-   * 2.1.2 InclusiveNode
-      * 2.1.2.1 If
-      * 2.1.2.2 Else
-      * 2.1.2.3 SimpleLoop
-      * 2.1.2.4 DoLoop
-      * 2.1.2.5 RecordDeclaration
-      * 2.1.2.6 FunctionDeclaration
-      * 2.1.2.7 ProcedureDeclaration
-   * 2.1.3 IfElse
-* 2.2 Root
+* 2.1 [GraphicalNode](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1-GraphicalNode)
+   * 2.1.1 [FlatNode](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.1-FlatNode)FlatNode
+      * 2.1.1.1 [SpVariableDeclaration](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.1.1-SpVariableDeclaration)
+      * 2.1.1.2 [Assignment](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.1.2-Assignment)
+      * 2.1.1.3 [ArrayDeclaration](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.1.3-ArrayDeclaration)
+      * 2.1.1.4 [Read](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.1.4-Read)
+      * 2.1.1.5 [Write](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.1.5-Write)
+      * 2.1.1.6 [RcVariableDeclaration](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.1.6-RcVariableDeclaration)
+      * 2.1.1.7 [FunctionCall](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.1.7-FunctionCall)
+      * 2.1.1.8 [ProcedureCall](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.1.8-ProcedureCall)
+   * 2.1.2 [InclusiveNode](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.2-InclusiveNode)
+      * 2.1.2.1 [If](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.2.1-If)
+      * 2.1.2.2 [Else](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.2.2-Else)Else
+      * 2.1.2.3 [SimpleLoop](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.2.3--SimpleLoop)
+      * 2.1.2.4 [DoLoop](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.2.4-DoLoop)
+      * 2.1.2.5 [RecordDeclaration](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.2.5-RecordDeclaration)
+      * 2.1.2.6 [FunctionDeclaration](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.2.6-FunctionDeclaration)
+      * 2.1.2.7 [ProcedureDeclaration](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.2.7-ProcedureDeclaration)
+   * 2.1.3 [IfElse](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.3-IfElse)
+* 2.2 [Root](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.2-Root)
