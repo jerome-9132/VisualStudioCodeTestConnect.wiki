@@ -1,5 +1,5 @@
 * 2.1 [GraphicalNode](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1-GraphicalNode)
-   * 2.1.1 [FlatNode](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.1-FlatNode)FlatNode
+   * 2.1.1 [FlatNode](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.1-FlatNode)
       * 2.1.1.1 [SpVariableDeclaration](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.1.1-SpVariableDeclaration)
       * 2.1.1.2 [Assignment](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.1.2-Assignment)
       * 2.1.1.3 [ArrayDeclaration](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.1.3-ArrayDeclaration)
@@ -10,7 +10,7 @@
       * 2.1.1.8 [ProcedureCall](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.1.8-ProcedureCall)
    * 2.1.2 [InclusiveNode](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.2-InclusiveNode)
       * 2.1.2.1 [If](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.2.1-If)
-      * 2.1.2.2 [Else](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.2.2-Else)Else
+      * 2.1.2.2 [Else](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.2.2-Else)
       * 2.1.2.3 [SimpleLoop](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.2.3--SimpleLoop)
       * 2.1.2.4 [DoLoop](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.2.4-DoLoop)
       * 2.1.2.5 [RecordDeclaration](https://github.com/jerome-9132/VisualStudioCodeTestConnect/wiki/2.1.2.5-RecordDeclaration)
