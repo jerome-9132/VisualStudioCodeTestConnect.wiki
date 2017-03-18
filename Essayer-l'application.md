@@ -20,18 +20,18 @@ Un tutoriel est disponible à cette adresse : https://git-scm.com/book/en/v2/Git
 * Windows : npm devrait avoir été installé avec le précédent installateur.
 * Linux (Debian/Ubuntu/Mint) : `sudo apt install npm`
 
-### 4. Ouvrir une console/terminal et aller jusqu'à la racine du clone du repository.
+### 5. Ouvrir une console/terminal et aller jusqu'à la racine du clone du repository.
 Vous avez défini la localisation de la racine du repository _**au point 2**_.  
 Sur windows utiliser Powershell plutôt que le prompt.
 
-### 5. Installer electron via npm (node.js) :
-Dans la console/terminal _**(ouverte au point 4)**_ taper au choix :
+### 6. Installer electron via npm (node.js) :
+Dans la console/terminal _**(ouverte au point 5)**_ taper au choix :
 * (Pour installer en tant que dependance du projet) `npm install electron --save-dev`  
  	OU
 * (Pour installer globalement sur la machine - ajouter au path) `sudo npm install electron -g`
 
-### 6. Installer les modules nécessaires au programme :
-Dans la console/terminal _**(ouverte au point 4)**_ taper  `npm install`
+### 7. Installer les modules nécessaires au programme :
+Dans la console/terminal _**(ouverte au point 5)**_ taper  `npm install`
 
-### 7. Lancer l'application :
-Dans la console/terminal _**(ouverte au point 4)**_ taper  `npm start`
+### 8. Lancer l'application :
+Dans la console/terminal _**(ouverte au point 5)**_ taper  `npm start`
