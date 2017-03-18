@@ -16,6 +16,10 @@ Un tutoriel est disponible à cette adresse : https://git-scm.com/book/en/v2/Git
 * Windows : chercher l'installateur sur internet
 * Linux (Debian/Ubuntu/Mint) : `sudo apt install nodejs-legacy`
 
+### 4. Installer npm :
+* Windows : npm devrait avoir été installé avec le précédent installateur.
+* Linux (Debian/Ubuntu/Mint) : `sudo apt install npm`
+
 ### 4. Ouvrir une console/terminal et aller jusqu'à la racine du clone du repository.
 Vous avez défini la localisation de la racine du repository _**au point 2**_.  
 Sur windows utiliser Powershell plutôt que le prompt.
